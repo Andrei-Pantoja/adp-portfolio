@@ -5,9 +5,7 @@ import {
   Linkedin, ChevronRight, ArrowUpRight, Sparkles
 } from "lucide-react";
 
-/* ----------------------------------------------------------------
-   DATA
------------------------------------------------------------------*/
+/*DATA*/
 
 const NAV_LINKS = [
   { id: "home", label: "Home" },
@@ -123,9 +121,7 @@ function getPdfPreviewSrc(file) {
 
 const RESUME_URL = "/CV.pdf";
 
-/* ----------------------------------------------------------------
-   HOOKS
------------------------------------------------------------------*/
+/*HOOKS*/
 
 function useReveal(threshold = 0.15) {
   const ref = useRef(null);
@@ -167,9 +163,7 @@ function Reveal({ children, delay = 0, className = "" }) {
   );
 }
 
-/* ----------------------------------------------------------------
-   BACKGROUND
------------------------------------------------------------------*/
+/*BACKGROUND*/
 
 function AnimatedBackground() {
   return (
@@ -224,9 +218,7 @@ function AnimatedBackground() {
   );
 }
 
-/* ----------------------------------------------------------------
-   NAVBAR
------------------------------------------------------------------*/
+/*NAVBAR*/
 
 function Navbar({ active, onNavigate }) {
   const [open, setOpen] = useState(false);
@@ -332,9 +324,7 @@ function Navbar({ active, onNavigate }) {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: HERO
------------------------------------------------------------------*/
+/*SECTION: HERO*/
 
 function Hero({ onNavigate }) {
   return (
@@ -446,9 +436,7 @@ function FloatBadge({ className, icon: Icon, label, delay }) {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: ABOUT
------------------------------------------------------------------*/
+/*SECTION: ABOUT*/
 
 function About() {
   const stats = [
@@ -533,9 +521,7 @@ function SectionHeading({ eyebrow, title, sub }) {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: SKILLS
------------------------------------------------------------------*/
+/*SECTION: SKILLS*/
 
 function Skills() {
   return (
@@ -578,9 +564,7 @@ function Skills() {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: PROJECTS
------------------------------------------------------------------*/
+/*SECTION: PROJECTS*/
 
 function Projects() {
   const [filter, setFilter] = useState("all");
@@ -672,9 +656,7 @@ function Projects() {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: EXPERIENCE
------------------------------------------------------------------*/
+/*SECTION: EXPERIENCE*/
 
 function Experience() {
   return (
@@ -716,9 +698,7 @@ function Experience() {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: CERTIFICATIONS
------------------------------------------------------------------*/
+/*SECTION: CERTIFICATIONS*/
 
 function Certifications() {
   const [selected, setSelected] = useState(null);
@@ -843,9 +823,7 @@ function Certifications() {
   );
 }
 
-/* ----------------------------------------------------------------
-   SECTION: CONTACT + RESUME
------------------------------------------------------------------*/
+/*SECTION: CONTACT + RESUME*/
 
 function Contact() {
   return (
@@ -913,9 +891,7 @@ function Contact() {
   );
 }
 
-/* ----------------------------------------------------------------
-   FOOTER
------------------------------------------------------------------*/
+/*FOOTER*/
 
 function Footer() {
   return (
@@ -928,9 +904,7 @@ function Footer() {
   );
 }
 
-/* ----------------------------------------------------------------
-   ROOT
------------------------------------------------------------------*/
+/*ROOT*/
 
 export default function Portfolio() {
   const [active, setActive] = useState("home");
